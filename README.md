@@ -46,7 +46,7 @@ Half science, half curiosity, all for fun.
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" alt="Matplotlib" />
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=js,dart,php,laravel,html,css,tailwind,mysql,sqlite,git,github,vscode&perline=11" alt="web and tools" />
+  <img src="https://skillicons.dev/icons?i=js,dart,php,laravel,html,css,tailwind,mysql,sqlite,git,github,vscode&perline=12" alt="web and tools" />
 </p>
 
 ---
