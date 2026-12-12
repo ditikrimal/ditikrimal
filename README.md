@@ -2,15 +2,23 @@
 
 # Yooo, I'm Ditik 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=7AA2F7&center=true&vCenter=true&width=520&lines=I+build+stuff+for+fun.+That's+it.;Apps%2C+tools%2C+side+quests.;Usually+coding+at+2am+%E2%98%95;Nepal+%F0%9F%87%B3%F0%9F%87%B5" alt="typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=7AA2F7&center=true&vCenter=true&width=520&lines=I+build+stuff+for+fun.+That's+it.;Want+it+to+exist%3F+I+make+it.;Python%2C+data+%26+simulations.;Usually+coding+at+2am+%E2%98%95;Nepal+%F0%9F%87%B3%F0%9F%87%B5" alt="typing intro" />
 
 </div>
 
 ---
 
+I don't wait for the perfect app to show up. If I want something to exist, I just make it.
+A music player with no ads? Built it. A home screen that looks the way I want? Built it.
+These days that itch looks like **Python crunching numbers**: pulling messy real-world data,
+cleaning it up, and throwing **thousands of simulations** at it to see what actually holds up.
+Half science, half curiosity, all for fun.
+
 - 🌍 Based in **Nepal**
-- 🛠️ Mostly building **desktop + Android apps** and **web tools**
-- 🧠 Currently into **Kotlin**, **C#/.NET**, **Python** and **TypeScript**
+- 🧪 Into **data analysis** + **Monte Carlo simulations**: Python, NumPy, pandas, SciPy
+- 📈 Probability, modelling, and checking the numbers against reality
+- ⚡ Backends in **FastAPI**, front ends in **React + TypeScript**
+- 📱 Still building **desktop + Android apps** on the side (Kotlin, C#/.NET)
 - 🤝 Down to collab on anything that sounds fun
 - 📫 Hit me up: **rml.ditik@gmail.com**
 
@@ -30,9 +38,15 @@
 ### 🧰 Things I use
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,cs,dotnet,py,ts,js,react,nextjs,flutter,dart&perline=11" alt="languages and frameworks" />
+  <img src="https://skillicons.dev/icons?i=py,fastapi,sklearn,ts,react,nextjs,kotlin,androidstudio,cs,dotnet,flutter&perline=11" alt="languages and frameworks" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=php,laravel,html,css,tailwind,mysql,sqlite,git,github,vscode&perline=11" alt="web and tools" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
+  <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" alt="SciPy" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=js,dart,php,laravel,html,css,tailwind,mysql,sqlite,git,github,vscode&perline=11" alt="web and tools" />
 </p>
 
 ---
