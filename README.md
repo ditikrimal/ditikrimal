@@ -54,7 +54,7 @@ Half science, half curiosity, all for fun.
 ### 📊 Numbers, for the nerds
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ditikrimal&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&border_radius=10" height="165" alt="GitHub stats" />
+  <img src="https://raw.githubusercontent.com/ditikrimal/ditikrimal/output/stats.svg" height="165" alt="GitHub stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ditikrimal&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&border_radius=10" height="165" alt="Top languages" />
   <br/>
   <img src="https://streak-stats.demolab.com?user=ditikrimal&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak" />
