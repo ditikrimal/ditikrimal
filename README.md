@@ -8,12 +8,6 @@
 
 ---
 
-### 🤙 The vibe
-
-No grand mission statement. I see something I want to exist, I build it.
-Sometimes it's a music player, sometimes it's a phone launcher, sometimes it's a random tool nobody asked for.
-If it's fun to make, I'm in.
-
 - 🌍 Based in **Nepal**
 - 🛠️ Mostly building **desktop + Android apps** and **web tools**
 - 🧠 Currently into **Kotlin**, **C#/.NET**, **Python** and **TypeScript**
