@@ -62,6 +62,16 @@ Half science, half curiosity, all for fun.
 
 ---
 
+### 🐍 Eating my commits
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ditikrimal/ditikrimal/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ditikrimal/ditikrimal/output/github-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/ditikrimal/ditikrimal/output/github-snake-dark.svg" />
+</picture>
+
+---
+
 ### 🌐 Find me around
 
 <p align="left">
