@@ -24,7 +24,9 @@ jobs:
             dist/github-snake-dark.svg?palette=github-dark
 
       - name: Stats card from the contribution calendar
-        run: python .github/scripts/stats_card.py dist/stats.svg
+        run: |
+          python .github/scripts/stats_card.py "$RUNNER_TEMP/stats.svg"
+          sudo cp "$RUNNER_TEMP/stats.svg" dist/stats.svg
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_USER: ${{ github.repository_owner }}
