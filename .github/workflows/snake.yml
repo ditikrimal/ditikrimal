@@ -14,14 +14,14 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
-
-      - uses: actions/checkout@v4
 
       - name: Stats card from the contribution calendar
         run: python .github/scripts/stats_card.py dist/stats.svg
