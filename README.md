@@ -1,3 +1,5 @@
+<img src="assets/banner.png" alt="ditikrimal" width="100%" />
+
 <div align="center">
 
 # Yooo, I'm Ditik 👋
@@ -53,12 +55,7 @@ Half science, half curiosity, all for fun.
 
 ### 📊 Numbers, for the nerds
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/ditikrimal/ditikrimal/output/stats.svg" height="228" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ditikrimal&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&border_radius=10&card_width=360" height="228" alt="Top languages" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=ditikrimal&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak" />
-</div>
+<img src="https://raw.githubusercontent.com/ditikrimal/ditikrimal/output/stats.svg" width="100%" alt="GitHub stats: contributions, streaks, activity and languages" />
 
 ---
 
