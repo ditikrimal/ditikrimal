@@ -1,39 +1,17 @@
 <img src="assets/banner.png" alt="ditikrimal" width="100%" />
 
-<div align="center">
+<img src="assets/hero.svg" width="100%" alt="Yooo, I'm Ditik. I build stuff for fun. Want it to exist? I make it. Python, data and simulations. Usually coding at 2am. Based in Nepal." />
 
-# Yooo, I'm Ditik
+<img src="assets/about.svg" width="100%" alt="About: I don't wait for the perfect app to show up. If I want something to exist, I just make it. Based in Nepal. Into data analysis and Monte Carlo simulations with Python, NumPy, pandas and SciPy. FastAPI backends, React + TypeScript front ends. Desktop and Android apps on the side (Kotlin, C#/.NET). Open to collabs." />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=D71921&center=true&vCenter=true&width=520&lines=I+build+stuff+for+fun.+That's+it.;Want+it+to+exist%3F+I+make+it.;Python%2C+data+%26+simulations.;Usually+coding+at+2am.;Based+in+Nepal." alt="typing intro" />
-
-</div>
-
----
-
-I don't wait for the perfect app to show up. If I want something to exist, I just make it.
-A music player with no ads? Built it. A home screen that looks the way I want? Built it.
-These days that itch looks like **Python crunching numbers**: pulling messy real-world data,
-cleaning it up, and throwing **thousands of simulations** at it to see what actually holds up.
-Half science, half curiosity, all for fun.
-
-- Based in **Nepal**
-- Into **data analysis** + **Monte Carlo simulations**: Python, NumPy, pandas, SciPy
-- Probability, modelling, and checking the numbers against reality
-- Backends in **FastAPI**, front ends in **React + TypeScript**
-- Still building **desktop + Android apps** on the side (Kotlin, C#/.NET)
-- Down to collab on anything that sounds fun
-- Hit me up: **rml.ditik@gmail.com**
+<a href="mailto:rml.ditik@gmail.com"><img src="https://img.shields.io/badge/Hit_me_up-rml.ditik%40gmail.com-0C0C0C?style=for-the-badge&labelColor=D71921" alt="Email rml.ditik@gmail.com" /></a>
 
 ---
 
 ### Stuff I made recently
 
-| Project | What it is |
-| --- | --- |
-| **[Tune](https://github.com/ditikrimal/tune-music)** | Ad-free YouTube Music player for Windows + Android. Light on battery, your own colours. |
-| **[Quiet Home](https://github.com/ditikrimal/quiet-home)** | A dot-matrix home screen for Nothing phones. Black tiles, dotted icons, no root needed. |
-| **[News Thumbnail Studio](https://github.com/ditikrimal/card-creator-for-news-and-articles)** | Thumbnail maker for Nepali newsrooms. Pick a brand, drop a photo, type a headline, done. |
-| **[Nike E-Commerce](https://github.com/ditikrimal/Nike_E_Commerce_Flutter)** | Flutter shop app mock-up. Where the Flutter era began. |
+<a href="https://github.com/ditikrimal/tune-music"><img src="assets/project-tune.svg" width="49%" alt="Tune: ad-free YouTube Music player for Windows + Android" /></a> <a href="https://github.com/ditikrimal/quiet-home"><img src="assets/project-quiet-home.svg" width="49%" alt="Quiet Home: dot-matrix home screen for Nothing phones" /></a><br/>
+<a href="https://github.com/ditikrimal/card-creator-for-news-and-articles"><img src="assets/project-thumbnail.svg" width="49%" alt="News Thumbnail Studio: thumbnail maker for Nepali newsrooms" /></a> <a href="https://github.com/ditikrimal/Nike_E_Commerce_Flutter"><img src="assets/project-nike.svg" width="49%" alt="Nike E-Commerce: Flutter shop app mock-up" /></a>
 
 ---
 
